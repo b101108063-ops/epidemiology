@@ -25,11 +25,11 @@ menu:
 
 完成本章學習後，您將能夠：
 - 說明流行病學研究中的**核心倫理原則（Beneficence、Autonomy、Justice）**
-- 理解**知情同意（Informed consent）**的要求與例外情況
-- 區分**隱私（Privacy）**與**保密性（Confidentiality）**的概念
-- 討論**利益衝突（Conflict of interest）**對研究誠信的影響
-- 描述**機構審查委員會（IRB）**的功能與運作方式
-- 了解**吹哨（Whistleblowing）**的倫理考量
+- 理解**知情同意（Informed consent）** 的要求與例外情況
+- 區分**隱私（Privacy）** 與**保密性（Confidentiality）** 的概念
+- 討論**利益衝突（Conflict of interest）** 對研究誠信的影響
+- 描述**機構審查委員會（IRB）** 的功能與運作方式
+- 了解**吹哨（Whistleblowing）** 的倫理考量
 
 ---
 
@@ -174,7 +174,7 @@ menu:
 
 ### 組成與功能
 
-**IRB（Institutional Review Board）**是負責審查研究計畫、確保人類受試者保護的獨立委員會。
+**IRB（Institutional Review Board）** 是負責審查研究計畫、確保人類受試者保護的獨立委員會。
 
 | 要求 | 說明 |
 |------|------|
