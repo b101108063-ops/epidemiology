@@ -11,7 +11,7 @@ languages:
     weight: 1
 
 outputs:
-  home: [HTML]
+  home: [HTML, JSON]
   section: [HTML]
 
 markup:
