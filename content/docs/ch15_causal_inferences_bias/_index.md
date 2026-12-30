@@ -225,7 +225,7 @@ After stratification by age:
 
 **Interaction** occurs when the effect of one exposure on disease risk is modified by the presence of another factor.
 
-> 也稱為 **Effect Modifier (效應修飾因子)** 或 **Synergism (协同作用)**。
+> 也稱為 **Effect Modifier (效應修飾因子)** 或 **Synergism (協同作用)**。
 
 ### Additive vs. Multiplicative Models | 加法與乘法模型
 

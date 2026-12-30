@@ -176,7 +176,7 @@ Consider feasibility, resources, time
 ```
 
 > **Historical Example:**
-> 外科醫師 Alton Ochsner 观察到几乎所有他手术的肺癌患者都有吸烟史，由此提出吸烟可能与肺癌存在因果关系的假设。
+> 外科醫師 Alton Ochsner 觀察到几乎所有他手术的肺癌患者都有吸煙史，由此提出吸煙可能與肺癌存在因果關系的假設。
 
 ---
 
